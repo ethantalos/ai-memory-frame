@@ -20,6 +20,9 @@ What the user tells Claude to start:
 ## 2. Check the tools
 
 - `git --version` works.
+- `git config --global user.name` and `git config --global user.email` both
+  print something. If either is empty, ask the user what to use and set it;
+  without them sync.sh cannot commit, and it fails silently.
 - `gh auth status` shows the user signed in. If not, ask them to run
   `gh auth login` themselves and wait for them.
 - On Windows, Git for Windows must be installed. Its Git Bash runs the
