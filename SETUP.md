@@ -7,7 +7,7 @@ The user does every sign-in themselves; never type a password for them.
 
 What the user tells Claude to start:
 
-- **First time:** "Clone Talos-Operations-LLC/ai-memory-frame from GitHub to a
+- **First time:** "Clone ethantalos/ai-memory-frame from GitHub to a
   temp folder and follow its SETUP.md."
 - **New device:** "Run `gh repo clone ai-memory ~/ai-memory`, then follow
   ~/ai-memory/SETUP.md."
@@ -36,7 +36,7 @@ step 4. If it is anything else, stop and ask.
 
 - **First time:** confirm with the user that a private repo named `ai-memory`
   will be made in their GitHub account. Then, from their home folder:
-  `gh repo create ai-memory --private --template Talos-Operations-LLC/ai-memory-frame --clone`
+  `gh repo create ai-memory --private --template ethantalos/ai-memory-frame --clone`
   Delete the temp copy of the frame afterwards.
 - **New device:** `gh repo clone ai-memory ~/ai-memory`. With no owner given,
   gh uses the signed-in account.
